@@ -35,8 +35,8 @@
 @supports (color: oklch(from red l c h)) {
   :root {
     --accent-on-dark: oklch(from var(--accent) max(l, .70) min(c, .17) h);
-    --accent-2: oklch(from var(--accent) .86 .115 calc(h + 38));
-    --accent-2-deep: oklch(from var(--accent) .62 .13 calc(h + 38));
+    --accent-2: oklch(from var(--accent) .86 .115 calc(h + max(-34, min(38, max((33 - h) * -20, -34), max((h - 335) * -20, -34)))));
+    --accent-2-deep: oklch(from var(--accent) .62 .13 calc(h + max(-34, min(38, max((33 - h) * -20, -34), max((h - 335) * -20, -34)))));
   }
 }
 .dark {
@@ -104,6 +104,8 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .btn.white { --b: #fff; --bi: var(--g950); background: #fff; box-shadow: 0 0 0 .5px rgb(19 19 22 / .16), 0 1px 1px rgb(19 19 22 / .06), 0 2px 3px rgb(19 19 22 / .08), inset 0 -1px rgb(19 19 22 / .03); }
 .btn.solid { background: linear-gradient(#43444a, #303138); box-shadow: 0 0 0 1px #26272d, inset 0 1px rgb(255 255 255 / .07), 0 1px 1px rgb(0 0 0 / .24), 0 2px 3px rgb(0 0 0 / .2); }
 .btn.block { display: flex; width: 100%; }
+/* wide submit buttons: one smooth fade, no step */
+form .btn, .formcard .btn { background: linear-gradient(rgb(255 255 255 / .13), rgb(255 255 255 / 0)), var(--b); } form .btn.white, .formcard .btn.white { background: #fff; }
 .btn.lg { height: 36px; padding: 0 16px; border-radius: 8px; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .center .cta { justify-content: center; }
@@ -166,6 +168,10 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .center { text-align: center; } .center .lede, .center .sub { margin-inline: auto; }
 .hero.product { padding: 215px 0 128px; } .hero.product .act { margin-top: 32px; }
 .hero.split { padding: 176px 0 96px; } .hero.split .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+/* line art never crosses text or the nav */
+.traces[data-traces="contour"], .traces[data-traces="plan"] { -webkit-mask: linear-gradient(transparent 56px, #000 170px); mask: linear-gradient(transparent 56px, #000 170px); } .traces[data-traces="contour"]::after { background: radial-gradient(620px 270px at 50% 48%, var(--bg) 72%, transparent); opacity: 1; }
+.hero.split > .traces { -webkit-mask: linear-gradient(90deg, transparent 50%, #000 74%), linear-gradient(transparent 56px, #000 170px); mask: linear-gradient(90deg, transparent 50%, #000 74%), linear-gradient(transparent 56px, #000 170px); -webkit-mask-composite: source-in; mask-composite: intersect; } .hero.split > .traces::after { display: none; }
+.hero.split > .wrap { isolation: isolate; }
 .hero.product { box-shadow: inset 0 -1px var(--line); }
 /* Focal object under the nav: a raised slab with one round medallion. Put one meaningful icon in it. */
 .medallion { position: absolute; z-index: 1; left: 50%; top: 40px; transform: translateX(-50%); width: 392px; max-width: 88%; height: 87px; border-radius: 0 0 16px 16px; background: linear-gradient(#f3f3f5, #fcfcfd); box-shadow: 0 0 0 .5px rgb(19 19 22 / .12), 0 1px 1px rgb(19 19 22 / .08), 0 6px 14px rgb(19 19 22 / .05); } .medallion > span { position: absolute; left: 50%; bottom: -41px; transform: translateX(-50%); width: 80px; height: 80px; border-radius: 50%; display: grid; place-items: center; color: #dadade; background: linear-gradient(#f1f1f4, #fdfdfe); box-shadow: inset 0 0 0 4px #fff, 0 0 0 4px rgb(238 238 241 / .8), 0 5px 9px 3px rgb(19 19 22 / .08); } .medallion svg { width: 36px; height: 36px; stroke-width: 1; filter: drop-shadow(0 1px #fff); } .dark .medallion { background: linear-gradient(#17171b, #232329); box-shadow: 0 0 0 1px rgb(255 255 255 / .05), 0 10px 20px rgb(0 0 0 / .3); } .dark .medallion > span { color: #0e0e11; background: linear-gradient(#27272d, #373840); box-shadow: inset 0 0 0 1px #41434d, 0 0 0 4px #131316; } .dark .medallion svg { filter: drop-shadow(0 1px rgb(255 255 255 / .1)); }
@@ -228,7 +234,9 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 /* ---------- chamfered section joins ---------- */
 .sec { position: relative; background: var(--bg); color: var(--ink); padding: 128px 0; }
 .sec.black { --bg: var(--g1000); } .sec.white { --bg: #fff; }
-.sec.line { box-shadow: inset 0 1px var(--line); } .sec.line::before { content: ""; position: absolute; inset: 1px 0 auto; height: 220px; background: radial-gradient(74% 100% at 50% 0, var(--shine), transparent); pointer-events: none; }
+/* .line: on product pages (after .hero.product) a full-width hairline with a white fade; everywhere else a quiet rule inside the content width, no fade */
+.sec.line::before { content: ""; position: absolute; top: 0; left: 50%; width: min(1200px, calc(100% - 48px)); height: 1px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, var(--line) 12%, var(--line) 88%, transparent); pointer-events: none; }
+.hero.product ~ .sec.line { box-shadow: inset 0 1px var(--line); } .hero.product ~ .sec.line::before { left: 0; width: auto; transform: none; content: ""; position: absolute; inset: 1px 0 auto; height: 220px; background: radial-gradient(74% 100% at 50% 0, var(--shine), transparent); pointer-events: none; }
 .sec.tight { padding: 80px 0; }
 .sec > .wrap { z-index: 1; }
 /* Leave 44px of extra bottom padding above a .rise. */
@@ -290,7 +298,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .feats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 80px auto 0; } .feats.n3 { max-width: 892px; } .feats.n4 { grid-template-columns: repeat(4, 1fr); } .feats.n1 { grid-template-columns: 1fr; gap: 14px; margin: 40px 0 0; }
 .feat { position: relative; padding-left: 26px; } .feat > svg { position: absolute; left: 0; top: 2px; width: 16px; height: 16px; color: var(--ink); } .feat .txt { margin-top: 8px; max-width: 260px; } .n1 .feat .txt { max-width: 340px; } .feat .more { margin-top: 10px; }
 .strip { display: grid; grid-template-columns: repeat(4, 1fr); } .strip .feat { padding: 32px 32px 34px 58px; min-height: 152px; border-left: 1px solid var(--line-soft); } .strip .feat > svg { left: 32px; top: 34px; } .strip .feat .txt { margin-left: -26px; } .strip .feat:first-child { border: 0; padding-left: 26px; } .strip .feat:first-child > svg { left: 0; }
-.strip-sec { position: relative; background: linear-gradient(#fdfdfd, var(--g50)); box-shadow: inset 0 1px var(--line), inset 0 -1px var(--line-soft); }
+.strip-sec { position: relative; } .hero.product ~ .strip-sec { background: linear-gradient(#fdfdfd, var(--g50)); box-shadow: inset 0 1px var(--line), inset 0 -1px var(--line-soft); }
 
 /* ---------- outline tile grids, rails ---------- */
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
@@ -338,7 +346,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .formpage { position: relative; padding: 122px 0 128px; background: radial-gradient(50% 40% at 85% 14%, color-mix(in oklab, var(--accent-2) 16%, transparent), transparent), radial-gradient(40% 50% at 6% 60%, color-mix(in oklab, var(--accent) 7%, transparent), transparent), var(--g50); }
 .formcard { position: relative; max-width: 576px; margin: 0 auto; padding: 64px 88px; border-radius: 12px; background: #fff; box-shadow: 0 0 0 .5px rgb(19 19 22 / .16), 0 1px 2px rgb(0 0 0 / .08), 0 16px 48px rgb(47 48 55 / .14); } .formcard h1 { font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -.02em; }
 .guide { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(var(--dot) 1.5px, transparent 0) calc(50% - 600px) 0 / 1px 4px repeat-y, linear-gradient(var(--dot) 1.5px, transparent 0) calc(50% - 288px) 0 / 1px 4px repeat-y, linear-gradient(var(--dot) 1.5px, transparent 0) calc(50% + 288px) 0 / 1px 4px repeat-y, linear-gradient(var(--dot) 1.5px, transparent 0) calc(50% + 600px) 0 / 1px 4px repeat-y, linear-gradient(90deg, var(--dot) 1.5px, transparent 0) 0 122px / 4px 1px repeat-x; }
-.field { display: block; margin-top: 24px; font-size: 13px; line-height: 20px; font-weight: 500; } .field em { font-style: normal; font-size: 11px; color: var(--g600); background: var(--g100); border-radius: 3px; padding: 1px 5px; margin-left: 4px; } .in { display: block; width: 100%; height: 32px; margin-top: 8px; padding: 0 12px; border: 0; border-radius: 6px; background: #fff; color: #131316; font-size: 13px; outline-offset: 1px; box-shadow: 0 0 0 .5px rgb(19 19 22 / .2), 0 1px 1px rgb(19 19 22 / .16), 0 2px 3px rgb(19 19 22 / .04); } textarea.in { height: 104px; padding: 10px 12px; } .ticks { margin-top: 24px; display: grid; gap: 12px; } .ticks li { display: flex; gap: 12px; align-items: center; font-weight: 500; } .ticks svg { width: 16px; height: 16px; }
+.field { display: block; margin-top: 24px; font-size: 13px; line-height: 20px; font-weight: 500; } .field em { font-style: normal; font-size: 11px; color: var(--g600); background: var(--g100); border-radius: 3px; padding: 1px 5px; margin-left: 4px; } .in { display: block; width: 100%; height: 32px; margin-top: 8px; padding: 0 12px; border: 0; border-radius: 6px; background: #fff; color: #131316; font-size: 13px; outline-offset: 1px; box-shadow: 0 0 0 .5px rgb(19 19 22 / .2), 0 1px 1px rgb(19 19 22 / .16), 0 2px 3px rgb(19 19 22 / .04); } select.in { appearance: none; -webkit-appearance: none; padding-right: 34px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%239394a1' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 6 3-3 3 3M5 10l3 3 3-3'/%3E%3C/svg%3E") right 10px center no-repeat; } textarea.in { height: 104px; padding: 10px 12px; } .ticks { margin-top: 24px; display: grid; gap: 12px; } .ticks li { display: flex; gap: 12px; align-items: center; font-weight: 500; } .ticks svg { width: 16px; height: 16px; }
 
 /* ---------- code ---------- */
 .code { border-radius: 10px; background: #2f3037; box-shadow: 0 0 0 4px #212126, inset 0 1px rgb(255 255 255 / .06); padding: 18px 16px; font: 400 13px/24px var(--mono); color: #fff; overflow: auto; } .code k { color: var(--accent-on-dark); } .code s { color: var(--accent-2); text-decoration: none; }
@@ -359,7 +367,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
   .wrap { padding-inline: 24px; } .announce { gap: 12px; font-size: 12px; } .announce::before, .announce::after { display: none; } .nav, .subnav { width: calc(100vw - 16px); } .subnav { overflow: hidden; }
   .nav .end > a.btn { display: none; } .d1, .d2, .d3 { font-size: 30px; line-height: 34px; letter-spacing: -.022em; font-weight: 600; } .lede { font-size: 15px; line-height: 24px; } .h2 { font-size: 30px; line-height: 38px; }
   .hero { padding-top: 116px; } .hero.home .copy, .hero.home .lede { text-align: left; } .hero.home .cta { justify-content: flex-start; } .hero.product { padding: 150px 0 80px; } .hero.split { padding: 130px 0 64px; } .pill:not(.fit) { width: 100%; }
-  .proof { grid-template-columns: 1fr 1fr; margin-top: 56px; } .proof::after { background: linear-gradient(90deg, transparent calc(50% - 1px), var(--line-soft) 0 50%, transparent 0); } .proof .mark { font-size: 17px; }
+  .proof { grid-template-columns: 1fr 1fr; margin-top: 56px; } .proof.one::after { background: linear-gradient(90deg, transparent calc(50% - 1px), var(--line-soft) 0 50%, transparent 0) !important; } .tabs > .tab:last-child:nth-child(odd) { grid-column: 1 / -1; } .logos.two::after { inset: 0 -20px; } .hero.split > .traces { display: none; } .proof::after { background: linear-gradient(90deg, transparent calc(50% - 1px), var(--line-soft) 0 50%, transparent 0); } .proof .mark { font-size: 17px; }
   .showcase { border-radius: 26px; margin-inline: -8px; width: calc(100% + 16px); } .tabs { grid-auto-flow: row; grid-template-columns: 1fr 1fr; height: auto; } .tab { height: 46px; font-size: 12px; min-width: 0; } .stage { height: 520px; border-radius: 21px; } .ghosts { display: none; } .minitabs { max-width: calc(100% - 24px); overflow-x: auto; scrollbar-width: none; } .minitabs .tab { height: 32px; }
   .sec { padding: 96px 0; } .sec.dip { padding-top: 140px; } .cut b { width: calc(100vw - 144px); } .cut svg { width: 64px; }
   .bento, .duo, .feats, .feats.n4, .strip, .rails, .plans, .plans.n2, .plans.n3, .entry, .wall > div { grid-template-columns: minmax(0, 1fr); } .cell.wide, .cell.x3 { grid-column: auto; } .cell.tall { grid-row: auto; min-height: 460px; }

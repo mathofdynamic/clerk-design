@@ -67,6 +67,9 @@ Titles run 14 to 30 characters per line and are balanced. Section ledes are at m
 - **Wires:** one-pixel lines, 45-degree bends in dark art, rounded bends in light art.
 - **Glow:** companion hue at the top, accent at the bottom, behind one object.
 
+- **Line art and text:** art fades out behind headlines and the nav. In a split hero it lives only on the picture side.
+- **Form controls:** selects carry a thin grey double chevron; submit buttons have one smooth fade without the step.
+
 ## Motion
 Buttons and links 300ms `cubic-bezier(.4,.36,0,1)`; link arrow slides 3px; tabs 150 to 200ms; chip marquee 100s per loop, pauses never needed. Everything stops under reduced motion.
 

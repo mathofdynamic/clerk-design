@@ -19,7 +19,7 @@ Marketing pages only (homepage, product, service, pricing, contact, booking, abo
 
 ## Step 1: brand brief (write it down first)
 - **Brand:** name, simple mark plus wordmark, **one accent colour** set in the BRAND block (`--accent`, and `--accent-ink` for text on it). It should be saturated and mid-dark so white text reads on it. For a light accent (yellow, lime) set `--accent-ink: #131316`.
-- `--accent-2` is the companion glow, derived 38 degrees along the hue wheel in current browsers (the plain cyan mix in the CSS is only a fallback), with `--accent-2-deep` as its mid tone. Look at the result: if it reads as a second brand colour, set **both** by hand, to a light and mid cyan for blue, violet and pink brands, or to pale tints of the accent for green, olive and brown ones.
+- `--accent-2` is the companion glow, derived 38 degrees along the hue wheel in current browsers (the plain cyan mix in the CSS is only a fallback), with `--accent-2-deep` as its mid tone. Look at the result: if it reads as a second brand colour, set **both** by hand, to a light and mid cyan for blue, violet and pink brands, or to pale tints of the accent for green, olive and brown ones. Reds turn towards rose, not orange.
 - **Audience and their questions:** write the 5 to 8 questions a visitor has, in the order they have them. This list decides your section order.
 - **Voice:** short plain statements, headlines of 4 to 9 words with no full stop, sentences under 20 words, real numbers.
 - **Background art:** `circuit` for devices, software and logistics, `plan` for buildings, places and trades, `contour` for food, health, land and outdoors. On dark heroes use `circuit` or `plan` only: contours read as noise there.
@@ -43,7 +43,7 @@ Each line is a complete page. Pick by what your visitor doubts first.
 - **Pricing:** pricing hero with plans → ledger of extras → one special offer panel → comparison → FAQ → footer. Stay on one ground: if the hero is dark, everything down to the footer is dark
 - **Contact or booking:** form card on guides → closing card or fact strip → footer
 
-Rhythm rule for any order: light pages carry **one or two dark chapters**. Product pages use plain `.sec.line` hairlines between light sections, go dark once near the end and stay dark through the footer; the 45-degree joins belong mostly to homepages and to the join before a comparison table. Never put two bentos next to each other. Change alignment (centred, left, split) at least every second section.
+Rhythm rule for any order: light pages carry **one or two dark chapters**. Product pages use plain `.sec.line` hairlines between light sections, go dark once near the end and stay dark through the footer; the 45-degree joins belong mostly to homepages and to the join before a comparison table. Never put two bentos next to each other. Light sections on homepages and campaign pages are separated by space alone; full-width hairlines belong to product pages (the CSS does this by itself). Change alignment (centred, left, split) at least every second section.
 
 ## What changes, what stays
 **Changes per brand:** accent, logo, all words, icons, section order and count, background art, showcase contents, cell pictures, photos, whether the hero action is a pill or two buttons, light or dark pricing.
