@@ -26,7 +26,7 @@ Raised neutrals between: #eeeef0, #e3e3e7, #d9d9de, #b7b8c2, #42434d, #2f3037.
 ## Type
 | Role | Size/line | Weight | Tracking |
 |---|---|---|---|
-| Product or pricing H1 | 64/72 | 700 | -.04em (Geist needs a little more than the reference's -.035) |
+| Product or pricing H1 | 64/72 | 700 | -.036em, word gaps -.02em |
 | Home H1 | 56/64 | 700 | -.035em |
 | Split hero H1 | 48/56 | 700 | -.035em |
 | Section title | 32/36 (32/40 under an eyebrow) | 600 | -.015 to -.022em |

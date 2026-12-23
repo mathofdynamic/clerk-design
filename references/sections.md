@@ -18,9 +18,9 @@ All of these work with `assets/chamfer.css` and `assets/chamfer.js`. The full ma
 | `.duo` + `.logos` | Breadth in two lists | template-home | Thin outline icons; add `<b>Name</b>` under an icon when it needs a label |
 | `.strip` | 4 quick facts | template-product | Ruled columns, no cards; put it right under a product hero |
 | `.sidebyside` + `.acc` | Steps next to the product | template-product | `.flip` puts the picture first. Give each step a `.txt` and it opens on click; `data-panel` swaps a picture |
-| `.arc` + `.feats.n4` | One idea, many sources | template-product | 10 orbs and one chip in the middle |
+| `.arc` + `.feats.n4` | One idea, many sources | template-product | 10 orbs and one chip in the middle, always with the four facts under it |
 | `.rails` | Two sides compared | template-product | Dotted lines with three nodes |
-| `.sidebyside.window` + `.picks` | The bigger picture | template-product | `.ui.win.glow` 728px wide |
+| `.sidebyside.window` + `.picks` | The bigger picture | template-product | `.ui.win.glow` 728px wide; `data-panel` on the rows swaps the window |
 | `.voices` | Real quotes | template-home, template-product (dark) | 3 to 4 cards per column |
 | `.faq` | Objections | template-home | 5 to 7 `<details>` |
 | `.plans` | Prices | template-pricing | One `.hot`; `.switch` changes price and note; 6 to 12 lines per plan with grey `<small>` sub-lines where the facts allow |
@@ -67,7 +67,7 @@ Remove `dark` from `<body>`, replace `sec dark black` by `sec`, drop `.aura`, an
 <div class="art"><div class="plate"><div>Oven</div><div>Flour</div><div>Baker</div></div></div>  <!-- a label or record -->
 <div class="art"><div class="cone"></div></div>                                                   <!-- attention, range, search -->
 ```
-`.read` is a one-line status, `.trail` a status with a history line, `.unit` stacked things (shelves, racks, crates), `.node` round items joined with a `.wire` SVG. A `.wire` stretches over the art: its viewBox should match the cell (395 by 170 for short, 395 by 360 for tall) and dials sit at the end of its lines. Give neighbouring cells different kinds of picture, and add `lit` to about a third of the cells for a soft top light.
+`.read` is a one-line status, `.trail` a status with a history line (four short labels in its `<ul>`), `.unit` stacked things (shelves, racks, crates), `.node` round items joined with a `.wire` SVG. A `.wire` stretches over the art: its viewBox should match the cell (395 by 170 for short, 395 by 360 for tall) and dials sit at the end of its lines. Give neighbouring cells different kinds of picture, and add `lit` to about a third of the cells for a soft top light.
 
 ## Pictures for light cells
 `.tiles` (portraits and blanks), `.rings` behind a group, `.chipbtn` (an action), `.segs` (choices), `.dashbox` with a `.ui` card in it, `.wire` with rounded bends between them.

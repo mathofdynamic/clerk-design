@@ -19,10 +19,10 @@ Marketing pages only (homepage, product, service, pricing, contact, booking, abo
 
 ## Step 1: brand brief (write it down first)
 - **Brand:** name, simple mark plus wordmark, **one accent colour** set in the BRAND block (`--accent`, and `--accent-ink` for text on it). It should be saturated and mid-dark so white text reads on it. For a light accent (yellow, lime) set `--accent-ink: #131316`.
-- `--accent-2` is the companion glow, derived 38 degrees along the hue wheel, with `--accent-2-deep` as its mid tone. For blue, violet and pink brands set **both** by hand to a light and a mid cyan if the derived hue feels wrong.
+- `--accent-2` is the companion glow, derived 38 degrees along the hue wheel in current browsers (the plain cyan mix in the CSS is only a fallback), with `--accent-2-deep` as its mid tone. Look at the result: if it reads as a second brand colour, set **both** by hand, to a light and mid cyan for blue, violet and pink brands, or to pale tints of the accent for green, olive and brown ones.
 - **Audience and their questions:** write the 5 to 8 questions a visitor has, in the order they have them. This list decides your section order.
 - **Voice:** short plain statements, headlines of 4 to 9 words with no full stop, sentences under 20 words, real numbers.
-- **Background art:** `circuit` for devices and software, `plan` for buildings, places and trades, `contour` for food, health, land and outdoors.
+- **Background art:** `circuit` for devices, software and logistics, `plan` for buildings, places and trades, `contour` for food, health, land and outdoors. On dark heroes use `circuit` or `plan` only: contours read as noise there.
 - **Real navigation, actions, prices and footer groups.**
 
 ## Step 2: build
@@ -55,7 +55,8 @@ Rhythm rule for any order: light pages carry **one or two dark chapters**. Produ
 4. Cards: 16px radius, 8px gaps in bentos, 24px padding, the four-layer `--card-shadow`. No visible borders on light cards.
 5. Neutral first: the hero action is the glass `.pill` by default (with an input, or `.pill.fit` with bubbles and one word group), or a dark `.btn` with a white `.btn` when there are two real choices. Use `.btn.accent` for one action per page (the recommended plan and its table column, the form, or the closing card). Buttons 30px high, 6px radius, beveled (ring, top highlight, stepped sheen). The pill is only for the hero action.
 6. Light and dark chapters meet through `.rise` or `.dip` (add `wide` between two dark grounds). The one exception is the dark close of a product page: `.sec.dark.flow`, a straight edge with a charcoal fade.
-7. Accent only in: an eyebrow on at most two sections, the active dot, one accent button, the icon of an active row, a soft glow behind one picture, chart bars and small status chips inside product cards. Never as a filled block.
+7. Accent only in: the logo, one hero bubble, an eyebrow on at most two homepage sections, the active dot, one accent button, the icon of an active row, a soft glow behind one picture, chart bars and small status chips inside product cards. Never as a filled block.
+8. Pages end quietly. Homepages close with voices or the FAQ, or one `.ctacard`. Product pages put the last action as a `.softpill` or small button in the left column of the dark voices section, then go straight to the footer.
 
 ## Imagery
 Every picture explains the sentence next to it. In dark cells use the engraved kit (`.dial .read .trail .slots .plate .unit .node .cone .wire`): monochrome, faint, and only one idea per cell. In light cells use real little interfaces, portraits in tiles, connector lines, dashed frames. In stages show one sharp object in front of faded neighbours.
@@ -78,8 +79,9 @@ Every picture explains the sentence next to it. In dark cells use the engraved k
 - [ ] One accent in the BRAND block; build script run; no `PASTE` left.
 - [ ] No Lanewise or pool content left; no reference names; no template headline reworded.
 - [ ] Hero: headline on two balanced lines, one supporting line, one action (pill, or dark button plus white button; on pricing pages the plans are the action).
+- [ ] A `.showcase` stage has a `.minitabs` switch at the bottom when there is a true second choice (who is looking, which size, which branch).
 - [ ] Every tab, step and menu does something; controls that do nothing are deleted.
-- [ ] Two to four main sections carry an eyebrow or a `.more` link under the lede; not all of them look the same.
+- [ ] Homepage: two to four sections carry an eyebrow or a `.more` link under the lede. Product pages: no eyebrows, start each section at its title.
 - [ ] Dark bento has 6 to 11 cells on a homepage; tall cells are filled to the bottom (`.trail`, `.plate`, a portrait), not half empty.
 - [ ] Every section title is 32px; body is 13 or 15px; nothing in between was invented.
 - [ ] Every dark cell has its own picture with about 160px of height; no empty cell; bento rows close flush.
