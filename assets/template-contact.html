@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk to Lanewise</title>
+<meta name="description" content="Ask a question or book a visit.">
+<style>
+/* >>> PASTE assets/chamfer.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: set these two lines. Every tint, glow and button derives from --accent.
+   Optional, for the companion glow: --accent-2 (light) and --accent-2-deep (mid). Set BOTH if the derived hue clashes,
+   for example with violet, blue or pink accents: --accent-2: #8fe6ff; --accent-2-deep: #2f9fd0; */
+:root { --accent: #0f8a6d; --accent-ink: #fff; }
+</style>
+</head>
+<body>
+<!-- ROLE: floating header. Brand, 4-6 real nav items, sign-in or phone, one action. Class "m" adds a menu caret. -->
+<header class="top"><div class="nav">
+  <a class="brand" href="#"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M2 4.500h14v2.600H2z"/><path fill="var(--accent)" d="M2 8.300h9.500v2.600H2z"/><path fill="currentColor" d="M2 12.100h14v2.600H2z" opacity=".35"/></svg>Lanewise</a>
+  <nav aria-label="Main"><a class="m" href="#">Pools</a><a class="m" href="#">Staffing</a><a href="#">Water safety</a><a href="#">Stories</a><a href="#">Pricing</a></nav>
+  <div class="end"><a href="#">Sign in</a><a href="#">Book a visit</a><a class="menu" href="#" aria-label="Menu"></a></div>
+</div></header>
+
+<!-- ROLE: one form on one card, crossed by dotted guides. Ask only what the reply needs. Works for booking, quotes, waitlists and applications. -->
+<main class="formpage"><div class="guide"></div><div class="formcard"><h1>Book a poolside visit</h1><p class="sub" style="margin-top:12px">We come to you, watch a busy hour and show what would change.</p>
+  <ul class="ticks"><li><svg data-i="check"></svg>Takes 45 minutes</li><li><svg data-i="check"></svg>No slides</li><li><svg data-i="check"></svg>A written plan afterwards</li></ul>
+  <form style="margin-top:44px" onsubmit="return false"><label class="field">Your name<input class="in" autocomplete="name"></label><label class="field">Work email<input class="in" type="email" autocomplete="email"></label><label class="field">Type of pool<select class="in"><option>Leisure centre</option><option>Outdoor lido</option><option>School</option></select></label><label class="field">Website <em>Optional</em><input class="in" type="url"></label><label class="field">What is getting in the way?<textarea class="in"></textarea></label><button class="btn accent block" style="margin-top:28px">Ask for a visit</button></form></div></main>
+<!-- ROLE: closing card. One sentence, one action, and the brand mark as a large embossed object. Use it on any page instead of a coloured banner. -->
+<section class="sec" style="padding:72px 0 40px"><div class="wrap"><div class="ctacard"><h2 class="h2" style="max-width:360px">Rather just try it?</h2><p class="sub">Splash is free for one tank. <b>Bring your timetable</b> and be open by the weekend.</p><div class="cta"><a class="btn accent arrow" href="#">Open a free pool</a><a class="btn white" href="#">Compare plans</a></div>
+  <svg class="emblem" viewBox="0 0 400 400" aria-hidden="true"><g><rect x="50" y="96" width="300" height="56" rx="28"/><rect x="50" y="178" width="200" height="56" rx="28"/><rect x="50" y="260" width="300" height="56" rx="28"/></g></svg></div></div></section>
+<!-- ROLE: footer. Real sitemap in 3-5 groups. Add class "dark" when the section above is dark. -->
+<footer class="foot-main"><div class="wrap">
+  <div class="grid"><a class="lg" href="#"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M2 4.500h14v2.600H2z"/><path fill="var(--accent)" d="M2 8.300h9.500v2.600H2z"/><path fill="currentColor" d="M2 12.100h14v2.600H2z" opacity=".35"/></svg>Lanewise</a>
+    <div><h4>Pools</h4><ul><li><a href="#">Lane bookings</a></li><li><a href="#">Swim school</a></li><li><a href="#">Galas and hire</a></li><li><a href="#">Front desk</a></li></ul></div>
+    <div><h4>Staff</h4><ul><li><a href="#">Lifeguard rota</a></li><li><a href="#">Certificates</a></li><li><a href="#">Handover notes</a></li></ul></div>
+    <div><h4>Water</h4><ul><li><a href="#">Test log</a></li><li><a href="#">Dosing alerts</a></li><li><a href="#">Inspection pack</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#">Who we are</a></li><li><a href="#">Jobs</a></li><li><a href="#">Stories</a></li><li><a href="#">Contact</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#">Accessibility</a></li></ul></div>
+  </div>
+  <div class="end"><span>© 2026 Lanewise Ltd.</span><span class="soc"><a href="#" aria-label="Email"><svg data-i="mail"></svg></a><a href="#" aria-label="Chat"><svg data-i="chat"></svg></a><a href="#" aria-label="Phone"><svg data-i="phone"></svg></a><a href="#" aria-label="Find us"><svg data-i="map"></svg></a></span></div>
+</div></footer>
+<script>
+/* >>> PASTE assets/chamfer.js HERE <<< */
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanewise pricing</title>
+<meta name="description" content="What Lanewise costs for one tank, one site or a whole region.">
+<style>
+/* >>> PASTE assets/chamfer.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: set these two lines. Every tint, glow and button derives from --accent.
+   Optional, for the companion glow: --accent-2 (light) and --accent-2-deep (mid). Set BOTH if the derived hue clashes,
+   for example with violet, blue or pink accents: --accent-2: #8fe6ff; --accent-2-deep: #2f9fd0; */
+:root { --accent: #0f8a6d; --accent-ink: #fff; }
+</style>
+</head>
+<body class="dark">
+<!-- ROLE: floating header. Brand, 4-6 real nav items, sign-in or phone, one action. Class "m" adds a menu caret. -->
+<header class="top"><div class="nav">
+  <a class="brand" href="#"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M2 4.500h14v2.600H2z"/><path fill="var(--accent)" d="M2 8.300h9.500v2.600H2z"/><path fill="currentColor" d="M2 12.100h14v2.600H2z" opacity=".35"/></svg>Lanewise</a>
+  <nav aria-label="Main"><a class="m" href="#">Pools</a><a class="m" href="#">Staffing</a><a href="#">Water safety</a><a href="#">Stories</a><a href="#">Pricing</a></nav>
+  <div class="end"><a href="#">Sign in</a><a href="#">Book a visit</a><a class="menu" href="#" aria-label="Menu"></a></div>
+</div></header>
+
+<!-- ROLE: pricing hero on near-black, with the art and one soft two-colour aura behind the headline. Pages may also be light: remove "dark" and "black". -->
+<section class="sec dark black" style="padding:150px 0 0;overflow:clip"><div class="traces" data-traces="circuit"></div><div class="aura"></div><div class="wrap center" style="z-index:2">
+  <h1 class="d1">Priced by the pool, <br>not the swimmer</h1><p class="lede" style="margin-top:16px">Pick a size. Change it when the season does.</p>
+  <!-- ROLE: 3 or 4 plans (.n3 for three). Exactly one .hot plan with the accent button. -->
+  <div class="plans"><div class="plan hot"><div class="up"><div class="ttl"><h2 class="h4">Splash</h2></div><p class="price">Free</p><p class="per">For as long as you like</p><p class="for">Try it with a single small tank.</p><a class="btn block accent" href="#">Start with one tank</a></div><div class="low"><p class="lbl">You get:</p><ul class="checks "><li>One tank</li><li>Up to 400 members</li><li>Lane bookings</li><li>Shared rota</li><li>Water test log<small>Last 90 days</small></li><li>Email help</li></ul></div></div><div class="plan "><div class="up"><div class="ttl"><h2 class="h4">Club</h2><div class="switch" data-price="club" data-a="£59" data-b="£49" data-note="club-per" data-na="per month" data-nb="per month, billed yearly"><button>Monthly</button><button class="on">Yearly</button></div></div><p class="price" id="club">£49</p><p class="per" id="club-per">per month, billed yearly</p><p class="for">A busy pool with regular lessons.</p><a class="btn block " href="#">Choose Club</a></div><div class="low"><p class="lbl">All of Splash, and:</p><ul class="checks "><li>3,000 members<small>£6 for each extra 500</small></li><li>Swim school<small>Registers and badges</small></li><li>Card payments</li><li>Automatic shift cover</li><li>Reminders by text<small>200 a month included</small></li><li>Test log for two years</li><li>Phone help on weekdays</li></ul></div></div><div class="plan "><div class="up"><div class="ttl"><h2 class="h4">Centre</h2><div class="switch" data-price="centre" data-a="£215" data-b="£180" data-note="centre-per" data-na="per month" data-nb="per month, billed yearly"><button>Monthly</button><button class="on">Yearly</button></div></div><p class="price" id="centre">£180</p><p class="per" id="centre-per">per month, billed yearly</p><p class="for">Several tanks and a full team.</p><a class="btn block " href="#">Choose Centre</a></div><div class="low"><p class="lbl">All of Club, and:</p><ul class="checks "><li>Unlimited members</li><li>Gate and till links</li><li>Dosing alerts<small>Up to six sensors</small></li><li>Private hire</li><li>Inspection pack</li><li>Help seven days a week</li></ul></div></div><div class="plan "><div class="up"><div class="ttl"><h2 class="h4">Region</h2></div><p class="price">Let us talk</p><p class="per">Yearly agreement</p><p class="for">Councils and trusts with many sites.</p><a class="btn block " href="#">Speak to a person</a></div><div class="low"><p class="lbl">All of Centre, and:</p><ul class="checks "><li>Staff shared across sites</li><li>Council sign-on</li><li>Your own test limits</li><li>Training days<small>Two a year, on site</small></li><li>Named contact</li></ul></div></div></div>
+</div>
+<!-- ROLE: add-ons or services in a ruled ledger: what is included, what costs extra. -->
+<div class="wrap" style="margin-top:56px;z-index:2"><div class="ledger"><div class="head center"><p class="tag">Extras</p><h2 class="h2">Add only what your water needs</h2><p class="sub">Each one works on every plan, and can be paused in winter.</p></div>
+<div class="entry"><div><span class="icobox"><svg data-i="book"></svg></span><div><h3 class="h4">Swim school plus</h3><p class="sub">Terms, teachers and badges for pools with more than one class at a time.</p><a class="more" href="#">Add it</a></div></div><div><span class="badge">In every plan</span><p class="h4">One class a week</p><ul class="checks "><li>Register on any phone</li><li>Badge records</li><li>Parent messages</li></ul></div><div><span class="badge hi">Extra</span><p class="h4">£25 a month</p><ul class="checks hi"><li>Unlimited classes</li><li>Term renewals<small>Sent four weeks ahead</small></li><li>Teacher pay reports</li></ul></div></div><div class="entry"><div><span class="icobox"><svg data-i="drop"></svg></span><div><h3 class="h4">Plant room</h3><p class="sub">Sensors and dosing, watched all night.</p><a class="more" href="#">Add it</a></div></div><div><span class="badge">In every plan</span><p class="h4">Manual test log</p><ul class="checks "><li>Phone entry</li><li>Safe range alerts</li></ul></div><div><span class="badge hi">Extra</span><p class="h4">£40 a month</p><ul class="checks hi"><li>Live sensor feed</li><li>Dosing history</li><li>Engineer call-out link</li></ul></div></div>
+</div></div>
+<!-- ROLE: one offer for a special group, in a bordered panel with a small outline grid. -->
+<div class="wrap" style="margin-top:96px;z-index:2"><div class="panel"><div><h2 class="h2">Volunteer-run pools pay half, for good</h2><a class="btn arrow" href="#" style="margin:24px 0 20px">Tell us about your pool</a><ul class="checks "><li>For charities, trusts and parish pools</li><li>Includes setup and one training day</li><li>No end date</li></ul></div><div class="logos two"><span><svg data-i="heart"></svg></span><span><svg data-i="leaf"></svg></span><span><svg data-i="home"></svg></span><span><svg data-i="sun"></svg></span></div></div></div>
+<div class="wrap center" style="padding-top:140px;padding-bottom:150px;z-index:2"><p class="lede">Already in the water with</p><div class="logorow"><span class="mark heavy"><svg data-i="wave"></svg>northgate</span><span class="mark serif">Seabrook Lido</span><span class="mark light">eastmoor</span><span class="mark mono">MARINE RD</span><span class="mark"><svg data-i="layers"></svg>Tarn Valley</span></div></div></section>
+<!-- ROLE: the full comparison, for people who read every row. -->
+<section class="sec dark rise wide"><div class="wrap"><div class="head center"><p class="tag">Line by line</p><h2 class="h2">Every plan, side by side</h2></div><div class="cmpwrap"><table class="cmp"><thead><tr><th scope="col">What is in it</th><th scope="col" class="hot">Splash<br><a class="btn accent" href="#">Start free</a></th><th scope="col">Club<br><a class="btn" href="#">Choose</a></th><th scope="col">Centre<br><a class="btn" href="#">Choose</a></th></tr></thead><tbody>
+<tr class="grp"><td colspan="4">The basics</td></tr><tr><td>Price<small>Billed yearly.</small></td><td>£0</td><td>£49 a month</td><td>£180 a month</td></tr><tr><td>Tanks<small>Each body of water you test separately.</small></td><td>1</td><td>3</td><td>Unlimited</td></tr><tr><td>Members<small>People with a login or a card.</small></td><td>400</td><td>3,000</td><td>Unlimited</td></tr><tr><td>Staff logins<small>Lifeguards, desk and managers.</small></td><td>5</td><td>25</td><td>Unlimited</td></tr>
+<tr class="grp"><td colspan="4">On poolside</td></tr><tr><td>Automatic shift cover<small>Asks the next qualified person.</small></td><td><span class="no" role="img" aria-label="Not included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr><tr><td>Certificate checks<small>Stops expired staff being booked.</small></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr><tr><td>Dosing alerts<small>Needs a compatible sensor.</small></td><td><span class="no" role="img" aria-label="Not included"></span></td><td><span class="no" role="img" aria-label="Not included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr><tr><td>Inspection pack<small>One file for the inspector.</small></td><td><span class="no" role="img" aria-label="Not included"></span></td><td><span class="no" role="img" aria-label="Not included"></span></td><td><span class="yes" role="img" aria-label="Included"></span></td></tr>
+</tbody></table></div></div></section>
+<!-- ROLE: footer. Real sitemap in 3-5 groups. Add class "dark" when the section above is dark. -->
+<footer class="foot-main dark"><div class="wrap">
+  <div class="grid"><a class="lg" href="#"><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M2 4.500h14v2.600H2z"/><path fill="var(--accent)" d="M2 8.300h9.500v2.600H2z"/><path fill="currentColor" d="M2 12.100h14v2.600H2z" opacity=".35"/></svg>Lanewise</a>
+    <div><h4>Pools</h4><ul><li><a href="#">Lane bookings</a></li><li><a href="#">Swim school</a></li><li><a href="#">Galas and hire</a></li><li><a href="#">Front desk</a></li></ul></div>
+    <div><h4>Staff</h4><ul><li><a href="#">Lifeguard rota</a></li><li><a href="#">Certificates</a></li><li><a href="#">Handover notes</a></li></ul></div>
+    <div><h4>Water</h4><ul><li><a href="#">Test log</a></li><li><a href="#">Dosing alerts</a></li><li><a href="#">Inspection pack</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#">Who we are</a></li><li><a href="#">Jobs</a></li><li><a href="#">Stories</a></li><li><a href="#">Contact</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#">Accessibility</a></li></ul></div>
+  </div>
+  <div class="end"><span>© 2026 Lanewise Ltd.</span><span class="soc"><a href="#" aria-label="Email"><svg data-i="mail"></svg></a><a href="#" aria-label="Chat"><svg data-i="chat"></svg></a><a href="#" aria-label="Phone"><svg data-i="phone"></svg></a><a href="#" aria-label="Find us"><svg data-i="map"></svg></a></span></div>
+</div></footer>
+<script>
+/* >>> PASTE assets/chamfer.js HERE <<< */
+</script>
+</body>
+</html>
