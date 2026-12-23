@@ -15,7 +15,7 @@ The HTML of each example is in [`examples/`](examples/). All three brands are in
 
 ## How well does it match?
 Blind visual judges compared pages built with this skill against Clerk's real pages, ignoring brand and wording.
-Final score: **92.1 / 100 raw, 99.5 calibrated** (two of the site's own product pages score 92.5 against each other; the target was 90 raw or 95 calibrated). Two examples scored 90.9 and 89.3; the clinic scored 84.0, just under the 85 we aim for. Method, controls, every round and known gaps: [VERIFICATION.md](VERIFICATION.md).
+Final score: **92.1 / 100 raw, 99.5 calibrated** (two of the site's own product pages score 92.5 against each other; the target was 90 raw or 95 calibrated). The three examples scored 89.2, 90.9 and 89.3 (target 85); the clinic is a rebuild after a first version scored 84.0. Small fixes were made after the scored rounds and are listed in the verification. Method, controls, every round and known gaps: [VERIFICATION.md](VERIFICATION.md).
 
 ## Install
 ```bash
