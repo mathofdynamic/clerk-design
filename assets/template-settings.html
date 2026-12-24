@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking settings · Lanewise</title>
+<style>
+/* >>> PASTE assets/dash.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: one accent drives buttons, links, switches, avatars and charts. For a pale accent also set --accent-ink: #131316. */
+:root { --accent: #0b7a8f; --accent-ink: #fff; }
+</style>
+</head>
+<body>
+<!-- Lanewise and every name, number and sentence below are made up. Replace all of it with the real product's. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="d-app">
+<!-- ROLE sidebar: who and where (top), find, the product's own areas, one optional card, the account. Areas with inner pages open a second panel with a back arrow. -->
+<aside class="d-side" aria-label="Main navigation"><div class="d-side-in">
+  <div class="d-side-head"><button class="d-switcher" type="button" data-menu="m-site"><span class="d-logo"><svg data-i="wave"></svg></span><span class="trunc" data-label>Harbour Pool</span><svg data-i="updown"></svg></button></div>
+  <div class="d-side-body">
+    <button class="d-find" type="button" data-dialog="find"><svg data-i="search"></svg><span>Find...</span><kbd class="d-kbd">CTRL</kbd><kbd class="d-kbd">K</kbd></button>
+    <!-- Root panel. Group by how people work, 2 to 4 groups, 3 to 5 links each. A small product needs only this panel. -->
+    <nav class="d-nav" data-nav="root" hidden aria-label="All areas">
+      <a href="template-dashboard.html#today"><svg data-i="gauge"></svg>Today</a>
+      <button type="button" data-open-nav="lessons"><svg data-i="wave"></svg>Lessons</button>
+      <a href="#"><svg data-i="calendar"></svg>Timetable</a>
+      <a href="#"><svg data-i="users"></svg>Swimmers<span class="count">412</span></a>
+      <h2>Building</h2>
+      <a href="#"><svg data-i="drop"></svg>Water checks</a>
+      <a href="#"><svg data-i="wrench"></svg>Repairs</a>
+      <h2>Office</h2>
+      <a href="#"><svg data-i="card"></svg>Payments</a>
+      <a href="#"><svg data-i="chat"></svg>Messages</a>
+      <button type="button" data-open-nav="settings"><svg data-i="gear"></svg>Settings</button>
+    </nav>
+    <nav class="d-nav sub" data-nav="lessons" hidden aria-label="Lessons">
+      <button class="back" type="button" data-open-nav="root"><svg data-i="back"></svg>Lessons</button>
+      <a href="template-dashboard.html"><svg data-i="wave"></svg>All groups</a>
+      <a href="#"><svg data-i="clock"></svg>Waiting list<span class="count">9</span></a>
+      <h2>Plan</h2>
+      <a href="#"><svg data-i="user"></svg>Teachers</a>
+      <a href="#"><svg data-i="flag"></svg>Badges and levels</a>
+      <a href="#"><svg data-i="calendar"></svg>Terms</a>
+    </nav>
+    <nav class="d-nav sub" data-nav="settings" aria-label="Settings">
+      <button class="back" type="button" data-open-nav="root"><svg data-i="back"></svg>Settings</button>
+      <h2>Pool</h2>
+      <a href="template-settings.html" aria-current="page"><svg data-i="gear"></svg>Bookings</a>
+      <a href="#"><svg data-i="clock"></svg>Opening hours</a>
+      <a href="#"><svg data-i="bell"></svg>Reminders</a>
+      <h2>Account</h2>
+      <a href="#"><svg data-i="users"></svg>Staff access</a>
+      <a href="#"><svg data-i="card"></svg>Plan and invoices</a>
+    </nav>
+  </div>
+  <div class="d-side-foot">
+    <!-- ROLE side card: ONE useful thing (set-up progress, quota, a new feature). Delete it if there is nothing to say. -->
+    <div class="d-promo"><button class="x" type="button" data-dismiss aria-label="Dismiss"><svg data-i="x"></svg></button><b>Term set-up</b><p>3 of 4 steps done. Next: check the holiday dates.</p><div class="d-meter"><i style="width:75%"></i></div></div>
+    <button class="d-account" type="button" data-menu="m-account"><span class="d-av sq m"><svg data-i="user"></svg></span><span class="trunc">Iris Vane</span><span class="d-plan">Manager</span><svg data-i="updown"></svg></button>
+  </div>
+</div></aside>
+<div class="d-shade"></div>
+<div class="d-main">
+<header class="d-top">
+  <button class="d-btn icon sm d-burger" type="button" aria-label="Open navigation" aria-expanded="false"><svg data-i="menu"></svg></button>
+  <!-- ROLE context: the one scope that changes what every page shows (term, site, environment, month). Drop it if there is none. -->
+  <button class="d-context" type="button" data-menu="m-term"><span class="dot ok"></span><span data-label>Autumn term</span><svg data-i="updown"></svg></button>
+  <div class="right">
+    <button class="d-btn icon sm d-bell" type="button" aria-label="2 notifications" data-menu="m-bell"><svg data-i="bell"></svg><i>2</i></button>
+    <a class="d-btn sm primary" href="#">Open booking page</a>
+  </div>
+</header>
+<main class="d-page" id="main">
+<div class="d-head line"><h1>Bookings</h1></div>
+<!-- ROLE settings: one tray per subject. A master switch sits in the tray head and hides its panel when off. One field per row, help text ABOVE the field. -->
+<div class="d-cols"><form class="d-stack" data-save>
+  <div class="d-tray">
+    <div class="d-tray-head"><button class="d-switch" type="button" role="switch" id="s-on" aria-checked="true" aria-labelledby="s-on-l" data-controls="b-on"></button><div><h2 id="s-on-l">Online booking</h2><p>Families can book and cancel places themselves. <a class="link" href="#">Learn more</a></p></div></div>
+    <div class="d-panel" id="b-on">
+      <div class="d-row"><label class="d-label" for="f-url">Booking page</label><p class="d-help">Share this address on posters and in messages.</p><div class="d-field ro"><input id="f-url" readonly value="lanewise.example/harbour-pool"><button class="d-ghost" type="button" data-copy="lanewise.example/harbour-pool" aria-label="Copy address"><svg data-i="clip"></svg></button></div></div>
+      <div class="d-row"><label class="d-label" for="f-days">Booking opens</label><p class="d-help">How early a place can be booked before the lesson starts.</p><div class="d-inline"><div class="d-field" style="width:320px;max-width:100%"><input id="f-days" inputmode="numeric" value="14"><span class="unit">days before</span></div></div></div>
+      <div class="d-row"><label class="d-label" for="f-msg">Message after booking</label><p class="d-help">Shown on screen and sent by email.</p><div class="d-field"><input id="f-msg" value="See you at the pool. Doors open ten minutes early."></div></div>
+    </div>
+  </div>
+  <div class="d-tray">
+    <div class="d-tray-head"><button class="d-switch" type="button" role="switch" id="s-wait" aria-checked="true" aria-labelledby="s-wait-l"></button><div><h2 id="s-wait-l">Waiting list</h2><p>When a place opens, the next family is offered it for 24 hours.</p></div></div>
+  </div>
+  <div class="d-tray">
+    <div class="d-tray-head"><div><h2>Cancelling</h2><p>What happens when a family cannot come.</p></div></div>
+    <div class="d-panel">
+      <div class="d-row"><div class="d-opts" style="margin:0"><label class="d-opt"><input class="d-check" type="radio" name="c" checked><div><b>Give a credit</b><p>The family can use it for another lesson this term.</p></div></label><label class="d-opt"><input class="d-check" type="radio" name="c"><div><b>Refund the payment</b><p>Paid back to the same card within five days.</p></div></label></div></div>
+      <div class="d-row"><div class="d-opt"><button class="d-switch" type="button" role="switch" id="s-late" aria-checked="false" aria-labelledby="s-late-l"></button><div><b id="s-late-l">Charge for late cancelling <span class="d-tag pro">Plus</span></b><p>Applies to cancelling less than two hours before the start.</p></div></div></div>
+    </div>
+  </div>
+  <div class="d-tray">
+    <div class="d-tray-head"><div><h2>Closed days</h2><p>No lessons can be booked on these days.</p></div><div class="end"><button class="d-act" type="button" data-toast="Day added"><svg data-i="plus"></svg>Add day</button></div></div>
+    <div class="d-panel"><div class="d-empty"><span class="tile"><svg data-i="calendar"></svg></span><h3>No closed days</h3><p>Add holidays and repair days so nobody books them.</p></div></div>
+  </div>
+  <!-- ROLE danger: always last, red tray, says what will happen. -->
+  <div class="d-tray danger"><div class="d-tray-head"><h2>Danger zone</h2></div><div class="d-panel"><div class="d-row"><b>Stop all bookings</b><p class="d-help">Every family with a booking is told. Lessons already paid for stay in the timetable.</p><button class="d-btn danger" type="button" data-dialog="stop"><svg data-i="ban"></svg>Stop all bookings</button></div></div></div>
+  <div class="d-save"><span>Unsaved changes</span><div class="d-btns"><button class="d-btn" type="button" data-reset>Discard</button><button class="d-btn primary" type="submit">Save</button></div></div>
+</form>
+<aside aria-label="Facts"><dl class="d-facts"><div><dt>Pool code</dt><dd><span class="mono">HARBOUR-01</span><button class="d-ghost" type="button" data-copy="HARBOUR-01" aria-label="Copy pool code"><svg data-i="clip"></svg></button></dd></div><div class="last"><dd style="display:block">Last changed <b>12 November 2026</b></dd></div></dl></aside>
+</div>
+</main>
+</div>
+</div>
+
+<!-- Shared menus and the find dialog -->
+<div class="d-pop" id="m-site" hidden><button type="button" role="menuitemradio" aria-checked="true">Harbour Pool</button><button type="button" role="menuitemradio" aria-checked="false">Mill Lane Baths</button></div>
+<div class="d-pop" id="m-account" hidden><a href="#"><svg data-i="user"></svg>Your profile</a><a href="#"><svg data-i="users"></svg>Staff access</a><hr><a href="#"><svg data-i="door"></svg>Sign out</a></div>
+<div class="d-pop" id="m-term" hidden><h4>Show data for</h4><button type="button" role="menuitemradio" aria-checked="true">Autumn term</button><button type="button" role="menuitemradio" aria-checked="false">Winter term</button></div>
+<div class="d-pop" id="m-bell" hidden><h4>New today</h4><a href="#"><svg data-i="drop"></svg>Chlorine check is late</a><a href="#"><svg data-i="clock"></svg>Two places opened in Seals</a></div>
+<dialog class="d-dialog sm" id="find" aria-label="Find"><div class="d-dialog-in"><div class="d-dialog-body"><label class="d-field"><svg data-i="search"></svg><input type="search" placeholder="Find a page..." aria-label="Find a page" autofocus></label><nav class="d-nav"><a data-find href="template-dashboard.html"><svg data-i="wave"></svg>All groups</a><a data-find href="template-detail.html"><svg data-i="flag"></svg>Tuesday Seals</a><a data-find href="template-settings.html"><svg data-i="gear"></svg>Booking settings</a></nav><p class="none muted" hidden style="padding:12px 6px 0">Nothing found</p></div></div></dialog>
+<dialog class="d-dialog sm" id="stop" aria-labelledby="stop-t"><form data-done="Bookings stopped" style="display:contents"><div class="d-dialog-in"><div class="d-dialog-head"><h2 id="stop-t">Stop all bookings?</h2></div><div class="d-dialog-body"><p class="muted">Families will not be able to book until you turn this back on.</p></div></div><div class="d-dialog-foot"><button class="d-btn" type="button" data-close>Cancel</button><button class="d-btn danger" type="submit">Stop bookings</button></div></form></dialog>
+<script>
+/* >>> PASTE assets/dash.js HERE <<< */
+</script>
+</body>
+</html>

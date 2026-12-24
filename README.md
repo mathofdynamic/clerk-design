@@ -1,8 +1,8 @@
 # clerk-design
 
-A design-direction skill for AI coding agents (Claude Code and others that read `SKILL.md`). It makes landing pages in a style modeled on **Clerk**'s marketing site for **any brand and product**: soft grey pages, tight bold headlines, four-layer shadows, small beveled buttons, dark chapters with 45-degree cut corners, engraved monochrome art and one quiet accent. It does not copy Clerk's content or brand.
+A design-direction skill for AI coding agents (Claude Code and others that read `SKILL.md`). It makes landing pages and product dashboards in a style modeled on **Clerk** for **any brand and product**: soft grey pages, tight bold headlines, four-layer shadows, small beveled buttons, dark chapters with 45-degree cut corners, engraved monochrome art and one quiet accent. It does not copy Clerk's content or brand.
 
-Marketing pages only. There is no dashboard mode yet.
+Two modes: **marketing** for public pages, and **dashboard** for screens inside a product (white panels in pale trays, grey sidebar with nested menus, roomy tables, calm forms; light theme only).
 
 ## Examples
 Built by fresh agents that had only this skill and a one-paragraph brief, for three unrelated brands:

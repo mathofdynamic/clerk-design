@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson groups · Lanewise</title>
+<style>
+/* >>> PASTE assets/dash.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: one accent drives buttons, links, switches, avatars and charts. For a pale accent also set --accent-ink: #131316. */
+:root { --accent: #0b7a8f; --accent-ink: #fff; }
+</style>
+</head>
+<body>
+<!-- Lanewise and every name, number and sentence below are made up. Replace all of it with the real product's. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="d-app">
+<!-- ROLE sidebar: who and where (top), find, the product's own areas, one optional card, the account. Areas with inner pages open a second panel with a back arrow. -->
+<aside class="d-side" aria-label="Main navigation"><div class="d-side-in">
+  <div class="d-side-head"><button class="d-switcher" type="button" data-menu="m-site"><span class="d-logo"><svg data-i="wave"></svg></span><span class="trunc" data-label>Harbour Pool</span><svg data-i="updown"></svg></button></div>
+  <div class="d-side-body">
+    <button class="d-find" type="button" data-dialog="find"><svg data-i="search"></svg><span>Find...</span><kbd class="d-kbd">CTRL</kbd><kbd class="d-kbd">K</kbd></button>
+    <!-- Root panel. Group by how people work, 2 to 4 groups, 3 to 5 links each. A small product needs only this panel. -->
+    <nav class="d-nav" data-nav="root" hidden aria-label="All areas">
+      <a href="template-dashboard.html#today" data-go="today"><svg data-i="gauge"></svg>Today</a>
+      <button type="button" data-open-nav="lessons"><svg data-i="wave"></svg>Lessons</button>
+      <a href="#"><svg data-i="calendar"></svg>Timetable</a>
+      <a href="#"><svg data-i="users"></svg>Swimmers<span class="count">412</span></a>
+      <h2>Building</h2>
+      <a href="#"><svg data-i="drop"></svg>Water checks</a>
+      <a href="#"><svg data-i="wrench"></svg>Repairs</a>
+      <h2>Office</h2>
+      <a href="#"><svg data-i="card"></svg>Payments</a>
+      <a href="#"><svg data-i="chat"></svg>Messages</a>
+      <button type="button" data-open-nav="settings"><svg data-i="gear"></svg>Settings</button>
+    </nav>
+    <nav class="d-nav sub" data-nav="lessons" aria-label="Lessons">
+      <button class="back" type="button" data-open-nav="root"><svg data-i="back"></svg>Lessons</button>
+      <a href="template-dashboard.html" data-go="groups" aria-current="page"><svg data-i="wave"></svg>All groups</a>
+      <a href="#"><svg data-i="clock"></svg>Waiting list<span class="count">9</span></a>
+      <h2>Plan</h2>
+      <a href="#"><svg data-i="user"></svg>Teachers</a>
+      <a href="#"><svg data-i="flag"></svg>Badges and levels</a>
+      <a href="#"><svg data-i="calendar"></svg>Terms</a>
+    </nav>
+    <nav class="d-nav sub" data-nav="settings" hidden aria-label="Settings">
+      <button class="back" type="button" data-open-nav="root"><svg data-i="back"></svg>Settings</button>
+      <h2>Pool</h2>
+      <a href="template-settings.html"><svg data-i="gear"></svg>Bookings</a>
+      <a href="#"><svg data-i="clock"></svg>Opening hours</a>
+      <a href="#"><svg data-i="bell"></svg>Reminders</a>
+      <h2>Account</h2>
+      <a href="#"><svg data-i="users"></svg>Staff access</a>
+      <a href="#"><svg data-i="card"></svg>Plan and invoices</a>
+    </nav>
+  </div>
+  <div class="d-side-foot">
+    <!-- ROLE side card: ONE useful thing (set-up progress, quota, a new feature). Delete it if there is nothing to say. -->
+    <div class="d-promo"><button class="x" type="button" data-dismiss aria-label="Dismiss"><svg data-i="x"></svg></button><b>Term set-up</b><p>3 of 4 steps done. Next: check the holiday dates.</p><div class="d-meter"><i style="width:75%"></i></div></div>
+    <button class="d-account" type="button" data-menu="m-account"><span class="d-av sq m"><svg data-i="user"></svg></span><span class="trunc">Iris Vane</span><span class="d-plan">Manager</span><svg data-i="updown"></svg></button>
+  </div>
+</div></aside>
+<div class="d-shade"></div>
+<div class="d-main">
+<header class="d-top">
+  <button class="d-btn icon sm d-burger" type="button" aria-label="Open navigation" aria-expanded="false"><svg data-i="menu"></svg></button>
+  <!-- ROLE context: the one scope that changes what every page shows (term, site, environment, month). Drop it if there is none. -->
+  <button class="d-context" type="button" data-menu="m-term"><span class="dot ok"></span><span data-label>Autumn term</span><svg data-i="updown"></svg></button>
+  <div class="right">
+    <button class="d-btn icon sm d-bell" type="button" aria-label="2 notifications" data-menu="m-bell"><svg data-i="bell"></svg><i>2</i></button>
+    <button class="d-btn sm primary" type="button" data-dialog="new-group">New booking</button>
+  </div>
+</header>
+<main class="d-page" id="main">
+
+<!-- VIEW 1, ROLE list of records: title, toolbar, optional note, one table. This is the everyday page. -->
+<section data-view="groups">
+  <div class="d-head line"><h1>All groups</h1></div>
+  <!-- ROLE toolbar: search, column choice, filter, and the ONE primary action of this page at the right. -->
+  <div class="d-toolbar">
+    <label class="d-field"><svg data-i="search"></svg><input type="search" data-for="groups" placeholder="Search..." aria-label="Search groups"></label>
+    <button class="d-btn" type="button" data-menu="m-cols"><svg data-i="gear"></svg>Columns<svg data-i="down"></svg></button>
+    <button class="d-btn icon" type="button" data-menu="m-filter" aria-label="Filter"><svg data-i="filter"></svg></button>
+    <div class="right"><button class="d-btn primary" type="button" data-dialog="new-group"><svg data-i="plus"></svg>Create group</button></div>
+  </div>
+  <!-- ROLE note: only for something true about everything on this page. Usually delete it. -->
+  <div class="d-note"><svg data-i="alert"></svg><span class="grow">Autumn places are open to members only. Public booking starts on 1 December.</span></div>
+  <div class="d-tray">
+    <div class="d-table-wrap"><div class="d-scroll"><table class="d-table" id="groups" data-table>
+      <thead><tr><th><button type="button">Group</button></th><th class="hide-s">Teacher</th><th class="hide-s">Level</th><th class="hide-s"><button type="button">Places taken</button></th><th>Status</th><th class="act"><span class="sr">Actions</span></th></tr></thead>
+      <tbody>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:134deg"><svg data-i="wave"></svg></span><div><b>Tuesday Seals</b><span>Learner pool, 16:30</span></div></div></td><td class="hide-s">Marta Lund</td><td class="hide-s">Level 2</td><td class="hide-s num" data-v="10">10 of 12</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Tuesday Seals"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Full"><td><div class="d-who"><span class="d-av sq" style="--a:67deg"><svg data-i="drop"></svg></span><div><b>Little Turtles</b><span>Learner pool, 09:15</span></div></div></td><td class="hide-s">Owen Pryce</td><td class="hide-s">Level 1</td><td class="hide-s num" data-v="8">8 of 8</td><td><span class="d-tag ">Full</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Little Turtles"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:335deg"><svg data-i="sun"></svg></span><div><b>Dawn Lengths</b><span>Main pool, 06:30</span></div></div></td><td class="hide-s">Sabine Holt</td><td class="hide-s">Adults</td><td class="hide-s num" data-v="14">14 of 20</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Dawn Lengths"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:268deg"><svg data-i="wave"></svg></span><div><b>Saturday Otters</b><span>Main pool, 10:00</span></div></div></td><td class="hide-s">Marta Lund</td><td class="hide-s">Level 4</td><td class="hide-s num" data-v="11">11 of 12</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Saturday Otters"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Needs teacher"><td><div class="d-who"><span class="d-av sq" style="--a:201deg"><svg data-i="flag"></svg></span><div><b>Deep End Club</b><span>Diving pit, 18:00</span></div></div></td><td class="hide-s">Tomas Reyes</td><td class="hide-s">Level 6</td><td class="hide-s num" data-v="6">6 of 8</td><td><span class="d-tag warn">Needs teacher</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Deep End Club"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:42deg"><svg data-i="heart"></svg></span><div><b>Quiet Hour</b><span>Main pool, 14:00</span></div></div></td><td class="hide-s">Owen Pryce</td><td class="hide-s">Adults</td><td class="hide-s num" data-v="9">9 of 16</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Quiet Hour"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Full"><td><div class="d-who"><span class="d-av sq" style="--a:109deg"><svg data-i="leaf"></svg></span><div><b>Friday Frogs</b><span>Learner pool, 15:45</span></div></div></td><td class="hide-s">Aiko Brandt</td><td class="hide-s">Level 1</td><td class="hide-s num" data-v="8">8 of 8</td><td><span class="d-tag ">Full</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Friday Frogs"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:176deg"><svg data-i="shield"></svg></span><div><b>Rookie Rescue</b><span>Main pool, 17:15</span></div></div></td><td class="hide-s">Tomas Reyes</td><td class="hide-s">Level 5</td><td class="hide-s num" data-v="7">7 of 10</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Rookie Rescue"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:243deg"><svg data-i="wave"></svg></span><div><b>Aqua Move</b><span>Main pool, 11:30</span></div></div></td><td class="hide-s">Sabine Holt</td><td class="hide-s">Adults</td><td class="hide-s num" data-v="18">18 of 20</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Aqua Move"><svg data-i="more"></svg></button></td></tr>
+        <tr data-href="template-detail.html" data-status="Open"><td><div class="d-who"><span class="d-av sq" style="--a:310deg"><svg data-i="home"></svg></span><div><b>Sunday Families</b><span>Learner pool, 10:30</span></div></div></td><td class="hide-s">Aiko Brandt</td><td class="hide-s">Mixed</td><td class="hide-s num" data-v="12">12 of 14</td><td><span class="d-tag ok">Open</span></td><td class="act"><button class="d-btn icon sm" type="button" data-menu="m-row" aria-label="Actions for Sunday Families"><svg data-i="more"></svg></button></td></tr>
+      </tbody>
+    </table></div></div>
+    <div class="d-pager" data-for="groups" data-total="10"><span data-range>1-10 of 10</span><span class="opt" style="display:contents"><hr class="opt"><span class="opt">Results per page</span><span class="d-pick sm opt"><select data-for="groups" aria-label="Results per page"><option>10</option><option>5</option></select></span></span><div class="end"><button class="d-ghost" type="button" data-step="first" aria-label="First page" style="width:16px"><svg data-i="first"></svg></button><button class="d-btn icon sm" type="button" data-step="-1" aria-label="Previous page"><svg data-i="left"></svg></button><span>Page <b data-page>1</b></span><button class="d-btn icon sm" type="button" data-step="1" aria-label="Next page"><svg data-i="right"></svg></button></div></div>
+  </div>
+</section>
+
+<!-- VIEW 2, ROLE overview: what needs attention today. Order by what the user decides first. Delete this view (and its link) if the product has no overview. -->
+<section data-view="today" hidden>
+  <div class="d-head line"><h1>Today</h1><div class="d-btns"><span class="d-pick"><select aria-label="Period"><option>Last 30 days</option><option>This term</option></select></span></div></div>
+  <div class="d-stack">
+    <div class="d-grid" style="--n:2">
+      <div class="d-tray" style="padding-top:4px"><div class="d-panel pad" style="min-height:332px">
+        <div class="d-stat"><div class="t">Swims booked</div><div class="v num">1,284</div><div class="s"><span class="up">8% more</span>than the 30 days before</div></div>
+        <div class="d-chart" data-points="31,36,28,40,44,38,22,35,41,39,47,45,40,26,38,44,49,43,51,46,30,42,48,52,47,55,50,34,49,58" data-labels="20 Oct,18 Nov" data-unit=" swims" aria-label="Swims booked per day, last 30 days"></div>
+      </div><div class="d-tray-foot"><svg data-i="clock"></svg>Updated 4 min ago<a class="end" href="#" data-go="groups">View groups <svg data-i="go"></svg></a></div></div>
+      <div class="d-tray" style="padding-top:4px"><div class="d-panel pad" style="min-height:332px;display:grid;align-content:center">
+        <div class="d-bars"><div><div class="t">Places filled<span>84%</span></div><div class="d-ticks" data-value="84"></div></div><div><div class="t">Water checks done<span>5 of 6</span></div><div class="d-ticks" data-value="83"></div></div><div><div class="t">Refunds<span>2%</span></div><div class="d-ticks" data-value="2" style="--c:var(--bad)"></div></div></div>
+      </div><div class="d-tray-foot"><svg data-i="clock"></svg>Updated 4 min ago</div></div>
+    </div>
+    <div class="d-tray">
+      <div class="d-tray-head"><h2>Needs a decision</h2></div>
+      <div class="d-panel">
+        <div class="d-line"><svg data-i="user"></svg><span class="strong">Deep End Club has no teacher on Thursday</span><div class="end"><a class="d-act sm" href="template-detail.html">Find cover</a></div></div>
+        <div class="d-line"><svg data-i="drop"></svg><span class="strong">The 12:00 water check is late</span><div class="end"><a class="d-act sm" href="#">Record check</a></div></div>
+        <div class="d-line"><svg data-i="clock"></svg><span class="strong">Two places opened in Tuesday Seals</span><div class="end"><a class="d-act sm" href="#">Offer to waiting list</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+</div>
+
+<!-- Shared menus and the find dialog -->
+<div class="d-pop" id="m-site" hidden><button type="button" role="menuitemradio" aria-checked="true">Harbour Pool</button><button type="button" role="menuitemradio" aria-checked="false">Mill Lane Baths</button></div>
+<div class="d-pop" id="m-account" hidden><a href="#"><svg data-i="user"></svg>Your profile</a><a href="#"><svg data-i="users"></svg>Staff access</a><hr><a href="#"><svg data-i="door"></svg>Sign out</a></div>
+<div class="d-pop" id="m-term" hidden><h4>Show data for</h4><button type="button" role="menuitemradio" aria-checked="true">Autumn term</button><button type="button" role="menuitemradio" aria-checked="false">Winter term</button></div>
+<div class="d-pop" id="m-bell" hidden><h4>New today</h4><a href="#"><svg data-i="drop"></svg>Chlorine check is late</a><a href="#"><svg data-i="clock"></svg>Two places opened in Seals</a></div>
+<dialog class="d-dialog sm" id="find" aria-label="Find"><div class="d-dialog-in"><div class="d-dialog-body"><label class="d-field"><svg data-i="search"></svg><input type="search" placeholder="Find a page..." aria-label="Find a page" autofocus></label><nav class="d-nav"><a data-find href="template-dashboard.html"><svg data-i="wave"></svg>All groups</a><a data-find href="template-detail.html"><svg data-i="flag"></svg>Tuesday Seals</a><a data-find href="template-settings.html"><svg data-i="gear"></svg>Booking settings</a></nav><p class="none muted" hidden style="padding:12px 6px 0">Nothing found</p></div></div></dialog>
+<div class="d-pop" id="m-cols" hidden><h4>Columns</h4><label><input class="d-check" type="checkbox" checked disabled>Group</label><label><input class="d-check" type="checkbox" checked data-col="1" data-for="groups">Teacher</label><label><input class="d-check" type="checkbox" checked data-col="2" data-for="groups">Level</label><label><input class="d-check" type="checkbox" checked data-col="3" data-for="groups">Places taken</label></div>
+<div class="d-pop" id="m-filter" hidden><h4>Status</h4><button type="button" role="menuitemradio" aria-checked="true" data-filter="status" data-for="groups">Any status</button><button type="button" role="menuitemradio" aria-checked="false" data-filter="status" data-value="Open" data-for="groups">Open</button><button type="button" role="menuitemradio" aria-checked="false" data-filter="status" data-value="Full" data-for="groups">Full</button><button type="button" role="menuitemradio" aria-checked="false" data-filter="status" data-value="Needs teacher" data-for="groups">Needs teacher</button></div>
+<div class="d-pop" id="m-row" hidden><a href="template-detail.html"><svg data-i="eye"></svg>Open group</a><button type="button" data-toast="Timetable sent"><svg data-i="mail"></svg>Send timetable</button><button type="button" data-toast="Group copied"><svg data-i="copy"></svg>Duplicate</button><hr><button type="button" class="bad" data-toast="Bookings paused"><svg data-i="ban"></svg>Pause bookings</button></div>
+<!-- ROLE create dialog: only the fields needed to start. Everything else lives on the record page. -->
+<dialog class="d-dialog" id="new-group" aria-labelledby="ng-t"><form data-done="Group created" style="display:contents"><div class="d-dialog-in">
+  <div class="d-dialog-head"><h2 id="ng-t">Create group</h2><span class="d-tag">Autumn term</span><button class="d-ghost" type="button" data-close aria-label="Close"><svg data-i="x"></svg></button></div>
+  <div class="d-dialog-body"><div class="d-form"><div class="full"><label class="d-label" for="ng-n">Group name</label><div class="d-field"><input id="ng-n" required placeholder="Monday Dolphins"></div></div>
+    <div><label class="d-label" for="ng-l">Level</label><div class="d-pick full"><select id="ng-l"><option>Level 1</option><option>Level 2</option><option>Adults</option></select></div></div><div><label class="d-label" for="ng-p">Places <span class="d-tag">Optional</span></label><div class="d-field"><input id="ng-p" inputmode="numeric" placeholder="12"></div></div></div>
+    <hr><label class="d-opt"><input class="d-check" type="checkbox"><div><b>Offer places to the waiting list first</b><p>Families on the list get two days before booking opens.</p></div></label></div>
+</div><div class="d-dialog-foot"><button class="d-btn" type="button" data-close>Cancel</button><button class="d-btn primary" type="submit">Create group</button></div></form></dialog>
+<script>
+/* >>> PASTE assets/dash.js HERE <<< */
+</script>
+</body>
+</html>

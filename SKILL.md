@@ -1,14 +1,20 @@
 ---
 name: clerk-design
-description: A landing-page design direction modeled on Clerk's marketing site and adapted to ANY brand. Soft light-grey pages, tight bold centred headlines, a floating white nav bar, white cards with fine multi-part shadows, a glass action pill, small beveled buttons with an inner highlight, a tabbed showcase in a grey tray, near-black chapters joined to light ones by 45-degree cut corners, engraved monochrome art in dark bento cells, dotted guide lines, and one accent used only as small text, dots, one button and a soft glow. Use when building a landing page, homepage, product or feature page, pricing page, contact or booking page and no other design system is specified, when the user wants Clerk-like design, or when this skill is named. It produces the user's own brand and content in this style, never a copy of Clerk. Marketing pages only; it has no dashboard mode yet.
+description: A design direction for landing pages and product dashboards, modeled on Clerk and adapted to ANY brand. Marketing mode has soft grey pages, tight bold centred headlines, a floating white nav bar, white cards with four-layer shadows, a glass action pill, small beveled buttons, near-black chapters joined to light ones by 45-degree cut corners, engraved monochrome art and one rationed accent. Dashboard mode is a light, quiet console: white panels set in pale grey trays, a grey sidebar with nested menus, roomy tables, facts columns, calm forms and the same small beveled buttons. Use when building a landing page, homepage, product, pricing, contact or booking page, or a dashboard, admin, list, record or settings screen, and no other design system is specified, when the user wants Clerk-like design, or when this skill is named. It produces the user's own brand and content in this style, never a copy of Clerk.
 ---
 
 # Chamfer design direction (modeled on Clerk)
 
 This skill gives any brand a precise, quiet, well-machined look: paper-grey surfaces, tiny type under tight bold headlines, shadows made of four thin layers, and dark chapters that slot into light ones. It borrows **how the reference designs**, never what it says. A visitor should think "this is as polished as that site", never "this is that site".
 
-## Step 0: mode
-Marketing pages only (homepage, product, service, pricing, contact, booking, about, campaign). There is no dashboard mode yet. For a logged-in app screen, say so and do not stretch these files to fit.
+## Step 0: pick the mode
+| The user wants | Mode | Read and use |
+|---|---|---|
+| A page that sells or explains, seen before signing in | **Marketing** | the rest of this file, `assets/chamfer.css`, `assets/chamfer.js` |
+| A screen inside a logged-in product: dashboard, admin, list, record, settings, log | **Dashboard** | **`references/dashboard.md` instead of steps 1 and 2 below**, `assets/dash.css`, `assets/dash.js` |
+| Both | Both | separate files; never load both stylesheets in one page |
+
+**Dashboard mode in short:** copy the closest of `assets/template-dashboard.html` (record list and overview), `assets/template-detail.html` (one record) or `assets/template-settings.html` (forms), leave the `PASTE` markers, set `--accent` in its BRAND block, plan the navigation and screen mix for this product as `references/dashboard.md` says, rewrite every word, run `python3 <skill-dir>/scripts/build.py your-page.html`, then use the checklist at the end of that file. Everything below is marketing mode.
 
 | Page | Start from |
 |---|---|
