@@ -95,7 +95,7 @@ The round passed, so no second round was run. The two judges of each page gave n
 ### Example
 | example | brand, domain, accent | style score | own product, not a copy? | reference terms |
 |---|---|---|---|---|
-| pantry-dashboard | Larder North, food bank warehouse, blue | 87.7 (86.9 and 88.5; target 85) | yes | 0 |
+| pantry-dashboard | Larder North, food bank warehouse, blue | 87.7 (87.0 and 88.3; target 85) | yes | 0 |
 
 It was judged against the product's overview page and not edited by hand. It lost points mostly for being a different kind of page: no shortcut cards, single-line rows, a button and a tag in every row. The originality judge noted that the sidebar frame, the search field and the account block stay very close to the reference.
 
