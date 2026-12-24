@@ -98,7 +98,7 @@ h1 { font: 550 20px/28px var(--sans); letter-spacing: -.018em; } .d-head p, .d-l
 
 /* ---------- buttons and controls ---------- */
 .d-btns { display: flex; align-items: center; gap: 10px; }
-.d-btn { height: 32px; padding: 0 12px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 550; white-space: nowrap; background: linear-gradient(to top, rgba(0,0,0,.024), transparent 62%), #fff; box-shadow: var(--sh-btn); transition: background-color .12s, filter .12s; flex: none; user-select: none; }
+.d-btn { height: 32px; padding: 0 12px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 550; color: var(--ink); white-space: nowrap; background: linear-gradient(to top, rgba(0,0,0,.024), transparent 62%), #fff; box-shadow: var(--sh-btn); transition: background-color .12s, filter .12s; flex: none; user-select: none; }
 .d-btn > svg { color: var(--ink-2); } .d-btn > svg:first-child:not(:last-child) { margin-left: -4px; } .d-btn > svg:last-child:not(:first-child) { margin: 0 -2px 0 2px; width: 14px; }
 .d-btn:hover { background-color: #f7f7f8; } .d-btn:active, .d-btn[aria-expanded=true] { background-color: #f3f3f4; }
 .d-btn.sm { height: 24px; font-size: 12px; line-height: 16px; padding: 0 10px; } .d-btn.sm > svg { width: 14px; height: 14px; } .d-btn.sm > svg:first-child:not(:last-child) { margin-left: -4px; margin-right: -1px; }

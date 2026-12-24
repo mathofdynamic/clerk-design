@@ -27,12 +27,13 @@ Delete the view, menu, dialog or side card you do not need. A control that does 
 
 ## 3. Rules with numbers
 - **Shell:** sidebar 241px in tray grey, top bar 52px white, both with a #ececee hairline. Content up to 1152px wide with 24px gutters.
-- **Sidebar:** switcher, find field, links 32px high with 16px line icons in #90909d, 12px group labels. The current link is a #e4e4e6 block with dark text, **never the accent**. At most one card above the account row.
+- **Sidebar:** switcher, find field (name what it finds, such as "Find a van..."), links 32px high with 16px line icons in #90909d, 12px group labels. The current link is a #e4e4e6 block with dark text, **never the accent**. At most one card above the account row.
 - **Type:** Geist only. Page title 20/28, tray title 16/22, everything else 14/20 or 12/16. Two weights: 420 and 550. Geist Mono for codes and IDs only. No size above 28px, and that one only for a headline number.
 - **Colour:** ink #2b2b34, secondary #5f5f6f, faint #adadb7. The accent appears in the main button, links, switches, checks, avatars, the notification count and charts. Green, orange and red mean state and nothing else.
 - **Top bar:** left, the one scope that changes every page (season, site, month) with a dot and up-down arrows; right, the notification button and one small global action. Use them when the product has them; an empty top bar looks unfinished. The account row can carry a small grey `.d-plan` pill for a role or plan.
 - **Page head:** title at the left, hairline 24px under it, content 32px below. With tabs, the tab line replaces the hairline (use `.d-head` without `line`). No description under the page title unless it changes what people do.
 - **Buttons:** 32px high, 24px for small, radius 6px. White ones carry a faint grey fade at the bottom; the main one has a light top and a darker lower edge. One `.primary` per region: one in the top bar at most, one in the page. Extra actions inside trays are `.d-act` text in the accent.
+- **Chips:** `.d-chip` (dashed outline) is a filter people can press. Show plain counts as grey 12px text. In a table, tag the exceptions and leave the normal state as text when most rows share it.
 - **Lists:** toolbar first (280px search, white buttons, main action at the far right), then the table. Rows are 77px with a 40px avatar and two lines of text, 53px with one line, 40px with `.compact` for logs. Row actions show on hover at the far right. An empty value is a hyphen in the text colour.
 - **Avatars:** round for people (`data-face="1..n"`), square with 8px radius for things. Give only the main record an avatar.
 - **Status:** `.d-tag` 18px high, tinted 4% with a thin ring. One tag per row, words not colours alone.
